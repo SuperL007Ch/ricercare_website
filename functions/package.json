@@ -1,0 +1,14 @@
+{
+  "name": "brinchi-website-functions",
+  "private": true,
+  "main": "index.js",
+  "engines": { "node": "20" },
+  "scripts": {
+    "lint": "node --check index.js && node --check validation.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "firebase-admin": "^14.3.0",
+    "firebase-functions": "^7.3.2"
+  }
+}

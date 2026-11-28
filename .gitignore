@@ -1,0 +1,6 @@
+.DS_Store
+.firebase/
+firebase-debug.log
+functions/node_modules/
+functions/.secret.local
+*.log
